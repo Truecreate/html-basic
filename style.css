@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-box {
+    background-color: aqua;
+    color: black;
+    margin: 20px;
+    padding: 15px;
+}
